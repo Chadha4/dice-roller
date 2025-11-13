@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Roll the Dice!</h1>
+        <div class="content">
+            <div class="dice-section">
+                <div class="dice-display" id="diceDisplay">
+                </div>
+                <button id="rollButton">Roll Dice</button>
+                <div>
+                    <label for="diceCount">Number of Dice:</label>
+                    <select id="diceCount">
+                        <option value="1" selected>1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+                <div class="history">
+                    <h2>Roll History</h2>
+                    <ul id="rollHistory"></ul>
+                </div>
+            </div>
+            <div class="statistics">
+                <h2>Statistics</h2>
+                <p>Average Roll: <span id="averageRoll">0</span></p>
+                <p>Most Common Roll: <span id="mostCommonRoll">0</span></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 
